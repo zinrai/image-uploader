@@ -3,7 +3,7 @@ module github.com/zinrai/image-uploader
 go 1.26.0
 
 require (
-	go.etcd.io/bbolt v1.5.0
+	go.etcd.io/bbolt v1.5.1
 	golang.org/x/image v0.49.0
 )
 
